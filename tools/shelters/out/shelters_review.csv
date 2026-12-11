@@ -1,0 +1,292 @@
+Id,Name,Mileage,Elevation,Latt,Long,State,change,old_name,old_mileage,mileage_delta,old_elevation,moved_m,name_similarity,trail_offset_m,atc_status,trail_club,atc_global_id
+1,Amicalola Falls (Max Epperson) Shelter,0.0,1833,34.558142,-84.248364,GA,matched,Max Epperson Shelter,-8.7,8.7,1858,53,0.6,9106,Official A.T. Shelter,Georgia Appalachian Trail Club,a4a6ba19-8c98-4f2f-b752-28fc372e3a74
+2,Black Gap Shelter,0.0,3170,34.617494,-84.198489,GA,matched,Black Gap Shelter,-1.5,1.5,3300,29,1.0,1101,Official A.T. Shelter,Georgia Appalachian Trail Club,88b6ea46-75c8-448f-a703-347e28a72817
+3,Springer Mtn Shelter,0.2,3717,34.629341,-84.192787,GA,matched,Springer Mountain Shelter,0.2,0.0,3730,16,1.0,151,Official A.T. Shelter,Georgia Appalachian Trail Club,3ff3f750-47c3-4b8d-907c-ce3591a464ec
+4,Stover Creek Shelter,2.8,2943,34.65031,-84.197205,GA,matched,Stover Creek Shelter,2.8,0.0,2930,2,1.0,60,Official A.T. Shelter,Georgia Appalachian Trail Club,7c3a8449-c2bc-4018-89d8-b65b3a4a397f
+5,Hawk Mtn Shelter,8.2,3145,34.666169,-84.136362,GA,matched,Hawk Mountain Shelter,8.1,0.1,3200,16,1.0,177,Official A.T. Shelter,Georgia Appalachian Trail Club,6b719e24-8588-45ab-ab83-7aaed6d1a063
+6,Gooch Mtn Shelter,15.7,2771,34.655701,-84.049961,GA,matched,Gooch Mountain Shelter,15.7,0.0,3000,6,1.0,85,Official A.T. Shelter,Georgia Appalachian Trail Club,75d11496-9804-4648-a073-1fc38e3e5c35
+7,Woods Hole Shelter,27.6,3621,34.737297,-83.954944,GA,matched,Woods Hole Shelter,27.7,-0.1,3600,6,1.0,319,Official A.T. Shelter,Georgia Appalachian Trail Club,76e04c41-026f-4e43-a904-8818d64047fa
+8,Blood Mtn Shelter,29.3,4446,34.740046,-83.937419,GA,matched,Blood Mountain Shelter,28.9,0.4,4450,2,1.0,0,Official A.T. Shelter,Georgia Appalachian Trail Club,ea54c5a7-d95a-4e6d-8416-fe10df6d90c2
+9,Whitley Gap Shelter,38.4,3355,34.712622,-83.834371,GA,matched,Whitley Gap Shelter,38.0,0.4,3370,16,1.0,1448,Official A.T. Shelter,Georgia Appalachian Trail Club,5035b89c-f189-482d-8f15-01eff19d86f9
+10,Low Gap Shelter,43.5,2962,34.776227,-83.824557,GA,matched,Low Gap Shelter,42.8,0.7,3050,6,1.0,89,Official A.T. Shelter,Georgia Appalachian Trail Club,ba0d3288-4ef6-4bfa-8ac5-8b5c0241907d
+11,Blue Mtn Shelter,50.8,3892,34.817222,-83.76671,GA,matched,Blue Mountain Shelter,50.1,0.7,3900,3,1.0,71,Official A.T. Shelter,Georgia Appalachian Trail Club,2eb8bf86-9ff1-4cf9-95fc-cf75f02e3bfa
+12,Tray Mtn Shelter,58.8,4220,34.80414,-83.676745,GA,matched,Tray Mountain Shelter,58.2,0.6,4200,3,1.0,92,Official A.T. Shelter,Georgia Appalachian Trail Club,69f6f980-5a58-4ed6-8331-7c6ebe10a874
+13,Deep Gap Shelter,66.1,3459,34.882513,-83.645963,GA,matched,Deep Gap Shelter,65.6,0.5,3550,6,1.0,336,Official A.T. Shelter,Georgia Appalachian Trail Club,bc545d11-54e6-4c5f-8256-75e5f6da8e36
+14,Plumorchard Shelter,74.3,3012,34.945987,-83.588293,GA,matched,Plumorchard Gap Shelter,73.7,0.6,3050,5,0.85,204,Official A.T. Shelter,Georgia Appalachian Trail Club,7c83fdd4-a488-4864-bd53-734a353d96b8
+15,Muskrat Creek Shelter,81.6,4568,35.020701,-83.581344,NC,matched,Muskrat Creek Shelter,81.0,0.6,4600,9,1.0,32,Official A.T. Shelter,Nantahala Hiking Club,fe96184e-71c9-418f-bdda-b221392890ee
+16,Standing Indian Shelter,86.6,4759,35.041981,-83.548055,NC,matched,Standing Indian Shelter,85.9,0.7,4760,1,1.0,42,Official A.T. Shelter,Nantahala Hiking Club,de227e4d-22bb-433b-bba8-d825b4666ebb
+17,Carter Gap Shelter,94.4,4551,34.999015,-83.494154,NC,matched,Carter Gap Shelter,93.5,0.9,4540,7,1.0,34,Official A.T. Shelter,Nantahala Hiking Club,00721d72-05aa-40f3-aba0-5e3b8db4a7ff
+18,Long Branch Shelter,103.3,4438,35.070033,-83.498134,NC,matched,Long Branch Shelter,102.2,1.1,4437,7,1.0,101,Official A.T. Shelter,Nantahala Hiking Club,71d04a1a-4de9-45a8-b4ea-fa6f243c46ac
+19,Rock Gap Shelter,106.7,3797,35.091555,-83.523035,NC,matched,Rock Gap Shelter,105.6,1.1,3760,4,1.0,39,Official A.T. Shelter,Nantahala Hiking Club,d4fcee73-5c4e-46b2-b3a5-6b46962fc0bb
+20,Siler Bald Shelter,114.7,4606,35.144277,-83.572465,NC,matched,Siler Bald Shelter,113.1,1.6,4600,6,1.0,293,Official A.T. Shelter,Nantahala Hiking Club,51adc2f0-1510-4cb4-bd62-0e2a7a8206ce
+21,Wayah Shelter,121.8,4621,35.187936,-83.562072,NC,matched,Wayah Bald Shelter,120.4,1.4,4759,272,0.67,47,Official A.T. Shelter,Nantahala Hiking Club,3fd79bce-1513-4f15-8e6a-ff27bcfc9e6a
+22,Cold Spring Shelter,126.9,4915,35.231209,-83.559963,NC,matched,Cold Spring Shelter,125.2,1.7,4920,13,1.0,5,Official A.T. Shelter,Nantahala Hiking Club,37b4d1ec-e772-4401-93af-e80ca8c1ab0d
+23,Wesser Bald Shelter,132.8,4064,35.282545,-83.582223,NC,matched,Wesser Bald Shelter,131.0,1.8,4115,13,1.0,43,Official A.T. Shelter,Nantahala Hiking Club,8fed72a0-1536-46f5-887f-8f5a59dea4e1
+24,A. Rufus Morgan Shelter,137.7,2111,35.324322,-83.590134,NC,matched,A. Rufus Morgan Shelter,135.9,1.8,2300,7,1.0,55,Official A.T. Shelter,Nantahala Hiking Club,39a2f155-3b0d-4533-864f-6aaedb823f49
+25,Sassafras Gap Shelter,145.8,4308,35.330626,-83.666726,NC,matched,Sassafras Gap Shelter,143.8,2.0,4330,31,1.0,87,Official A.T. Shelter,Smoky Mountain Hiking Club,ccb50a05-b05e-4d65-8ac7-1ac8eb3ddddc
+26,Brown Fork Gap Shelter,155.1,3763,35.374271,-83.733838,NC,matched,Brown Fork Gap Shelter,152.9,2.2,3800,7,1.0,126,Official A.T. Shelter,Smoky Mountain Hiking Club,2937a477-293e-4278-bf7a-e29a8e874d5a
+27,Cable Gap Shelter,161.4,2877,35.415263,-83.773441,NC,matched,Cable Gap Shelter,159.2,2.2,2880,4,1.0,6,Official A.T. Shelter,Smoky Mountain Hiking Club,8da42cfc-1bbb-4314-8d39-54d9cddc7429
+28,Fontana Dam Shelter,168.3,1781,35.448513,-83.793936,NC,matched,Fontana Dam Shelter,165.9,2.4,1775,5,1.0,31,Official A.T. Shelter,Smoky Mountain Hiking Club,25835b16-b6ba-43db-ab64-6703396d069f
+29,Mollies Ridge Shelter,180.1,4585,35.54589,-83.793561,TN,matched,Mollies Ridge Shelter,177.7,2.4,4570,6,1.0,3,Official A.T. Shelter,Smoky Mountain Hiking Club,6fd68eca-4bda-4817-9648-399b45cf5cb0
+30,Russell Field Shelter,183.3,4348,35.561826,-83.766465,NC,matched,Russell Field Shelter,180.8,2.5,4360,40,1.0,18,Official A.T. Shelter,Smoky Mountain Hiking Club,2e426f48-549f-4f59-a4f9-4bb70b2ba9cc
+31,Spence Field Shelter,186.2,4875,35.561851,-83.732638,NC,matched,Spence Field Shelter,183.7,2.5,4915,43,1.0,203,Official A.T. Shelter,Smoky Mountain Hiking Club,652e4f04-0c61-494d-b0c2-04dac24b43b8
+32,Derrick Knob Shelter,192.5,4881,35.566491,-83.641851,TN,matched,Derrick Knob Shelter,189.8,2.7,4880,17,1.0,0,Official A.T. Shelter,Smoky Mountain Hiking Club,ebaf0dd5-c5f1-4974-88b8-6accf9229fe0
+33,Silers Bald Shelter,198.3,5452,35.564239,-83.568277,NC,matched,Silers Bald Shelter,195.5,2.8,5460,9,1.0,0,Official A.T. Shelter,Smoky Mountain Hiking Club,57c2c6bb-5241-4a79-8a2b-37a9063cf9b2
+34,Double Spring Gap Shelter,200.0,5507,35.565204,-83.542563,NC,matched,Double Spring Gap Shelter,197.2,2.8,5505,18,1.0,2,Official A.T. Shelter,Smoky Mountain Hiking Club,f601ba0b-7a61-4bc5-81e4-865cc99923a5
+35,Mt. Collins Shelter,206.5,5841,35.594051,-83.470969,TN,matched,Mt. Collins Shelter,202.8,3.7,5870,37,1.0,383,Official A.T. Shelter,Smoky Mountain Hiking Club,dd6a06c0-7da5-4c60-9ecb-b841b1b1d958
+36,Icewater Spring Shelter,213.8,5917,35.629795,-83.386274,NC,matched,Icewater Spring Shelter,210.8,3.0,5920,1,1.0,26,Official A.T. Shelter,Smoky Mountain Hiking Club,7fb94c78-308d-48f8-b286-726be1e2a8c9
+37,Pecks Corner Shelter,221.1,5291,35.650816,-83.308465,NC,matched,Pecks Corner Shelter,218.2,2.9,5280,2,1.0,235,Official A.T. Shelter,Smoky Mountain Hiking Club,6c5f922b-5673-48f8-b6dd-2fdcf7344c74
+38,Tri-Corner Knob Shelter,226.6,5892,35.693871,-83.256559,NC,matched,Tri-corner Knob Shelter,223.4,3.2,5920,13,1.0,43,Official A.T. Shelter,Smoky Mountain Hiking Club,d157d682-91bf-4cb4-8aa6-0e2ee4759332
+39,Cosby Knob Shelter,234.4,4745,35.728308,-83.182004,NC,matched,Cosby Knob Shelter,231.1,3.3,4740,18,1.0,42,Official A.T. Shelter,Smoky Mountain Hiking Club,6bc0deea-824d-45b1-9a28-1d1acda33a96
+40,Davenport Gap Shelter,241.5,2567,35.769268,-83.123469,TN,matched,Davenport Gap Shelter,238.0,3.5,2600,7,1.0,40,Official A.T. Shelter,Smoky Mountain Hiking Club,b48de456-32ee-46ba-8e04-4405edec1836
+41,Groundhog Creek Shelter,252.5,2804,35.78179,-83.026214,NC,matched,Groundhog Creek Shelter,248.7,3.8,2850,11,1.0,146,Official A.T. Shelter,Carolina Mountain Club,c3cb1667-1f27-4f07-bf32-fa0767e7f8dd
+42,Roaring Fork Shelter,260.5,4001,35.804937,-82.949929,NC,matched,Roaring Fork Shelter,257.0,3.5,3590,15,1.0,31,Official A.T. Shelter,Carolina Mountain Club,c8e7ecb4-7b95-4df0-ac97-e92f0d558cb9
+43,Walnut Mtn Shelter,265.3,4252,35.83652,-82.936504,TN,matched,Walnut Mountain Shelter,261.8,3.5,4260,3,1.0,2,Official A.T. Shelter,Carolina Mountain Club,417ee497-8484-4398-8395-b80420600186
+44,Deer Park Mtn Shelter,275.3,2346,35.875961,-82.861239,NC,matched,Deer Park Mountain Shelter,271.7,3.6,2330,2,1.0,80,Official A.T. Shelter,Carolina Mountain Club,e605cb37-010c-49dc-a5fd-74cb59cda020
+45,Spring Mtn Shelter,289.8,3537,35.951821,-82.790123,TN,matched,Spring Mountain Shelter,285.9,3.9,3300,7,1.0,2,Official A.T. Shelter,Carolina Mountain Club,5ead0e69-26df-4e52-9106-e8098b299565
+46,Little Laurel Shelter,298.5,3648,36.015128,-82.736018,NC,matched,Little Laurel Shelter,294.5,4.0,3620,9,1.0,11,Official A.T. Shelter,Carolina Mountain Club,419b3b8a-efc4-491c-b1c4-8d40aae75a9d
+47,Jerry Cabin Shelter,305.2,4147,36.05656,-82.657144,NC,matched,Jerry Cabin Shelter,301.8,3.4,4150,2,1.0,3,Official A.T. Shelter,Carolina Mountain Club,71f91219-de0a-486c-986c-15f5d62d5c3b
+48,Flint Mtn Shelter,311.9,3567,36.034887,-82.596669,NC,matched,Flint Mountain Shelter,308.5,3.4,3570,4,1.0,19,Official A.T. Shelter,Carolina Mountain Club,cf548bce-eb01-49db-8f4f-dba753050977
+49,Hogback Ridge Shelter,321.6,4279,35.964068,-82.587143,NC,matched,Hogback Ridge Shelter,317.3,4.3,4255,2,1.0,146,Official A.T. Shelter,Carolina Mountain Club,b393fb11-8ae8-4303-9ac2-aa1ca32facc3
+50,Bald Mtn Shelter,331.8,5058,36.000132,-82.478136,TN,matched,Bald Mountain Shelter,327.4,4.4,5100,5,1.0,72,Official A.T. Shelter,Carolina Mountain Club,9de458a0-37c2-40c0-b6dd-cacc68b18303
+51,No Business Knob Shelter,342.7,3186,36.066626,-82.433594,TN,matched,No Business Knob Shelter,338.0,4.7,3180,5,1.0,0,Official A.T. Shelter,Tennessee Eastman Hiking and Canoeing Club,a549dc0c-7e58-4516-931a-fb9d4543b8cd
+52,Curley Maple Gap Shelter,353.2,3041,36.104265,-82.397059,TN,matched,Curley Maple Gap Shelter,348.5,4.7,3070,21,1.0,8,Official A.T. Shelter,Tennessee Eastman Hiking and Canoeing Club,5824b5d9-8a3d-43ad-afba-0717f5462cc2
+53,Cherry Gap Shelter,366.4,3956,36.129324,-82.264061,TN,matched,Cherry Gap Shelter,361.4,5.0,3900,11,1.0,19,Official A.T. Shelter,Tennessee Eastman Hiking and Canoeing Club,cae2361c-e48c-4a2e-8b2d-746ad1ae8e7d
+54,Clyde Smith Shelter,375.8,4427,36.14854,-82.161281,TN,matched,Clyde Smith Shelter,370.5,5.3,4400,9,1.0,82,Official A.T. Shelter,Tennessee Eastman Hiking and Canoeing Club,cb59cfcd-3d11-49d3-8b3d-b8540acc83b8
+55,Roan High Knob Shelter,384.1,6260,36.105153,-82.122219,TN,matched,Roan High Knob Shelter,379.0,5.1,6275,10,1.0,69,Official A.T. Shelter,Tennessee Eastman Hiking and Canoeing Club,3c87c470-88aa-4ea2-be34-4445f6dff72c
+56,Stan Murray Shelter,389.3,5058,36.112418,-82.065717,NC,matched,Stan Murray Shelter,384.2,5.1,5050,6,1.0,2,Official A.T. Shelter,Tennessee Eastman Hiking and Canoeing Club,fbd77bab-d4fd-481a-b236-728c098e317b
+57,Overmountain Shelter,390.9,4556,36.123566,-82.054317,NC,matched,Overmountain Shelter,386.1,4.8,4550,9,1.0,154,Official A.T. Shelter,Tennessee Eastman Hiking and Canoeing Club,ae386713-c34e-4ed3-9ef2-ca27fd126b8e
+58,Mountaineer Falls Shelter,409.1,3147,36.220157,-81.985685,TN,matched,Mountaineer Falls Shelter,404.1,5.0,3200,5,1.0,40,Official A.T. Shelter,Tennessee Eastman Hiking and Canoeing Club,3dc81a8f-c023-462b-a4de-0e636a8c0411
+59,Moreland Gap Shelter,418.8,3825,36.220125,-82.088318,TN,matched,Moreland Gap Shelter,413.7,5.1,3815,3,1.0,3,Official A.T. Shelter,Tennessee Eastman Hiking and Canoeing Club,dde3041e-280a-47f0-85f1-b200d5458326
+60,Laurel Fork Shelter,427.0,2246,36.278746,-82.136202,TN,matched,Laurel Fork Shelter,421.9,5.1,2450,3,1.0,72,Official A.T. Shelter,Tennessee Eastman Hiking and Canoeing Club,2eddb64b-091a-437f-91d2-0f7edb2f6cf7
+62,Vandeventer Shelter,443.4,3559,36.367074,-82.058769,TN,matched,Vandeventer Shelter,437.7,5.7,3620,0,1.0,5,Official A.T. Shelter,Tennessee Eastman Hiking and Canoeing Club,0497d0ed-e21f-4124-bc4e-88c247143c1e
+63,Iron Mtn Shelter,450.3,4098,36.435427,-81.990982,TN,matched,Iron Mountain Shelter,444.5,5.8,4125,4,1.0,3,Official A.T. Shelter,Tennessee Eastman Hiking and Canoeing Club,64f2873e-1921-4730-9c3f-96606c70a5bf
+64,Double Springs Shelter,458.1,4073,36.509133,-81.986096,TN,matched,Double Springs Shelter,452.2,5.9,4060,4,1.0,11,Official A.T. Shelter,Tennessee Eastman Hiking and Canoeing Club,b7b1d295-c9ac-407e-b19c-02837e761689
+,McQueen's Knob (Emergency) Shelter,465.0,3850,36.572245,-81.920206,TN,added,,,,,,,8,Official A.T. Shelter,Tennessee Eastman Hiking and Canoeing Club,16bc76e0-ca63-46e0-b815-375980625a49
+65,Abingdon Gap Shelter,466.4,3785,36.580911,-81.901802,TN,matched,Abingdon Gap Shelter,460.5,5.9,3785,8,1.0,3,Official A.T. Shelter,Tennessee Eastman Hiking and Canoeing Club,6c413158-7e0a-4ce1-ab3f-d0fe4895fbef
+66,Saunders Shelter,486.3,3279,36.637979,-81.713328,VA,matched,Saunders Shelter,479.7,6.6,3310,27,1.0,188,Official A.T. Shelter,Mount Rogers Appalachian Trail Club,4cf10bbb-ccb4-4559-9c50-fe1ac1a655a2
+67,Lost Mtn Shelter,493.0,3382,36.64422,-81.655936,VA,matched,Lost Mountain Shelter,486.7,6.3,3360,4,1.0,27,Official A.T. Shelter,Mount Rogers Appalachian Trail Club,39b10ce2-1164-4fbc-9cac-0ed5a5c0a83b
+68,Thomas Knob Shelter,505.4,5420,36.656639,-81.535219,VA,matched,Thomas Knob Shelter,499.1,6.3,5400,5,1.0,5,Official A.T. Shelter,Mount Rogers Appalachian Trail Club,b87c64c5-aaf8-4bea-a98c-120f171d3d3d
+69,Wise Shelter,510.4,4409,36.654031,-81.498417,VA,matched,Wise Shelter,504.2,6.2,4460,6,1.0,16,Official A.T. Shelter,Mount Rogers Appalachian Trail Club,8458bee3-c074-497e-855b-dc1179191395
+70,Old Orchard Shelter,516.4,4076,36.683275,-81.511027,VA,matched,Old Orchard Shelter,510.2,6.2,4050,23,1.0,6,Official A.T. Shelter,Mount Rogers Appalachian Trail Club,feb98960-24ea-4f2b-981e-d7fdabab4da7
+71,Hurricane Mtn Shelter,521.4,3873,36.715457,-81.509572,VA,matched,Hurricane Mountain Shelter,515.1,6.3,3850,12,1.0,71,Official A.T. Shelter,Mount Rogers Appalachian Trail Club,6296d76f-a4d8-4793-b42c-87f1075ebdfc
+72,Trimpi Shelter,530.6,2895,36.749241,-81.480387,VA,matched,Trimpi Shelter,524.3,6.3,2900,17,1.0,140,Official A.T. Shelter,Mount Rogers Appalachian Trail Club,eef7d717-6dd7-4057-b384-385737066446
+73,Partnership Shelter,540.5,3249,36.809533,-81.422419,VA,matched,Partnership Shelter,534.1,6.4,3360,4,1.0,2,Official A.T. Shelter,Piedmont Appalachian Trail Hikers,33dff458-ccd5-4fa2-83a2-9115c7299a32
+74,Chatfield Memorial Shelter,547.6,3219,36.850005,-81.363187,VA,matched,Chatfield Shelter,541.1,6.5,3150,3,0.67,6,Official A.T. Shelter,Piedmont Appalachian Trail Hikers,caafc82b-34e2-40bd-b744-b8a031c10592
+76,Knot Maul Branch Shelter,567.2,2780,37.000777,-81.404489,VA,matched,Knot Maul Branch Shelter,560.4,6.8,2880,4,1.0,13,Official A.T. Shelter,Piedmont Appalachian Trail Hikers,911bb24c-5f89-4ab7-a140-14db73267498
+77,Chestnut Knob Shelter,576.7,4408,37.05778,-81.399377,VA,matched,Chestnut Knob Shelter,569.8,6.9,4409,6,1.0,2,Official A.T. Shelter,Piedmont Appalachian Trail Hikers,a6300a16-227a-4c04-ae90-30623615a40e
+78,Jenkins Shelter,587.3,2460,37.093467,-81.247671,VA,matched,Jenkins Shelter,580.5,6.8,2500,9,1.0,71,Official A.T. Shelter,Piedmont Appalachian Trail Hikers,e65b5799-4d07-4b46-a8b1-6644863f23bb
+79,Helveys Mill Shelter,601.0,3066,37.130793,-81.102984,VA,matched,Helveys Mill Shelter,594.0,7.0,3090,3,1.0,378,Official A.T. Shelter,Outdoor Club of Virginia Tech,758a511f-ccb6-4d78-b4b0-4903e01c5bc4
+80,Jenny Knob Shelter,610.8,2593,37.155046,-80.980131,VA,matched,Jenny Knob Shelter,603.7,7.1,2800,1,1.0,82,Official A.T. Shelter,Roanoke Appalachian Trail Club,2a7af572-e004-4ab1-94d9-f9442ee0a3f0
+81,Wapiti Shelter,625.4,2632,37.223885,-80.82405,VA,matched,Wapiti Shelter,618.2,7.2,2640,3,1.0,66,Official A.T. Shelter,Roanoke Appalachian Trail Club,e0c7a993-b6c2-46dd-a22a-4b953888712d
+82,Doc's Knob Shelter,634.8,3534,37.270389,-80.836125,VA,matched,Docs Knob Shelter,627.7,7.1,3555,9,0.95,39,Official A.T. Shelter,Roanoke Appalachian Trail Club,f6a6d3cf-d647-4b24-ab34-a98dab7d1df4
+83,Rice Field Shelter,651.8,3365,37.374843,-80.758377,VA,matched,Rice Field Shelter,644.2,7.6,3375,3,1.0,66,Official A.T. Shelter,Outdoor Club of Virginia Tech,6ea784bc-f781-46d2-b37e-6dc9439ef93f
+84,Pine Swamp Branch Shelter,664.3,2530,37.42208,-80.608458,VA,matched,Pine Swamp Branch Shelter,656.7,7.6,2530,7,1.0,16,Official A.T. Shelter,Roanoke Appalachian Trail Club,e91798d4-2653-42f2-9567-8a2eeb3d1d55
+85,Bailey Gap Shelter,668.4,3522,37.401036,-80.576984,VA,matched,Bailey Gap Shelter,660.6,7.8,3525,10,1.0,21,Official A.T. Shelter,Roanoke Appalachian Trail Club,18914f47-3edf-4664-ae01-62acf28791c6
+86,War Spur Shelter,677.9,2346,37.397609,-80.473818,VA,matched,War Spur Shelter,669.4,8.5,2340,4,1.0,2,Official A.T. Shelter,Roanoke Appalachian Trail Club,66d835e5-e20f-4f14-9cb0-872eb1032e38
+87,Laurel Creek Shelter,684.4,2784,37.358976,-80.420962,VA,matched,Laurel Creek Shelter,675.2,9.2,2720,25,1.0,37,Official A.T. Shelter,Roanoke Appalachian Trail Club,47bdd87e-4fe2-4e66-b1d9-35ee7dee07bd
+88,Sarver Hollow Shelter,691.5,3080,37.354749,-80.337339,VA,matched,Sarver Hollow Shelter,681.8,9.7,3000,9,1.0,240,Official A.T. Shelter,Roanoke Appalachian Trail Club,ae02ec6d-a6d5-40f4-b5be-cb18c94fa837
+89,Niday Shelter,697.2,1973,37.387707,-80.264088,VA,matched,Niday Shelter,687.8,9.4,1800,8,1.0,34,Official A.T. Shelter,Roanoke Appalachian Trail Club,d099aa8f-28aa-40ff-9fc6-e01cc1781bf3
+90,Pickle Branch Shelter,708.0,1851,37.380202,-80.1846,VA,matched,Pickle Branch Shelter,697.9,10.1,1845,5,1.0,443,Official A.T. Shelter,Roanoke Appalachian Trail Club,4a9c130b-9e0e-4982-bbf8-3eefab1bd9c5
+91,Johns Spring Shelter,721.5,1928,37.385401,-80.07399,VA,matched,Johns Spring Shelter,711.5,10.0,1980,5,1.0,16,Official A.T. Shelter,Roanoke Appalachian Trail Club,53ff3b78-640c-48ae-92fd-cf4809b1a3b6
+92,Catawba Mtn Shelter,722.8,2179,37.388206,-80.057164,VA,matched,Catawba Mountain Shelter,712.5,10.3,2580,4,1.0,39,Official A.T. Shelter,Roanoke Appalachian Trail Club,3a3408cc-a20e-4ec6-b3d1-7a2dad3bdf67
+93,Campbell Shelter,725.4,2628,37.390851,-80.02917,VA,matched,Campbell Shelter,714.9,10.5,2580,6,1.0,32,Official A.T. Shelter,Roanoke Appalachian Trail Club,77fcb0e5-9678-4d70-83e7-c2cf63e2dfdb
+94,Lamberts Meadow Shelter,731.6,2104,37.434637,-79.987562,VA,matched,Lamberts Meadow Shelter,720.9,10.7,2080,4,1.0,32,Official A.T. Shelter,Roanoke Appalachian Trail Club,4be8353d-9835-4a6e-9241-06e30cfe5959
+95,Fullhardt Knob Shelter,746.8,2668,37.398546,-79.853689,VA,matched,Fullhardt Knob Shelter,735.3,11.5,2670,3,1.0,61,Official A.T. Shelter,Roanoke Appalachian Trail Club,b959188e-51d7-4357-9e87-feb8f1a4497a
+96,Wilson Creek Shelter,752.9,1863,37.419397,-79.785591,VA,matched,Wilson Creek Shelter,741.5,11.4,1830,4,1.0,26,Official A.T. Shelter,Roanoke Appalachian Trail Club,86707f8f-d803-4ac2-b864-0001aeacaad9
+97,Bobblets Gap Shelter,760.2,1936,37.467184,-79.701176,VA,matched,Bobblets Gap Shelter,748.8,11.4,1920,8,1.0,106,Official A.T. Shelter,Natural Bridge Appalachian Trail Club,b924dcf7-3ff7-4094-b53a-c76020ce2b15
+98,Cove Mtn (VA) Shelter,766.8,1931,37.511714,-79.650745,VA,matched,Cove Mountain Shelter,755.3,11.5,1925,10,0.73,32,Official A.T. Shelter,Natural Bridge Appalachian Trail Club,0ba4b95f-cfeb-4f8f-942e-07f9ed17f557
+99,Bryant Ridge Shelter,773.8,1317,37.53017,-79.585564,VA,matched,Bryant Ridge Shelter,762.3,11.5,1320,2,1.0,11,Official A.T. Shelter,Natural Bridge Appalachian Trail Club,6032d0e1-4488-4370-96cc-09b72c94a609
+100,Cornelius Creek Shelter,779.0,3161,37.493982,-79.547083,VA,matched,Cornelius Creek Shelter,767.2,11.8,3145,6,1.0,66,Official A.T. Shelter,Natural Bridge Appalachian Trail Club,14252a5c-0d4f-46f2-a189-42a487572bd1
+101,Thunder Hill Shelter,784.3,3912,37.527478,-79.503937,VA,matched,Thunder Hill Shelter,772.5,11.8,3960,4,1.0,51,Official A.T. Shelter,Natural Bridge Appalachian Trail Club,20c92ec6-a64f-409c-aa30-142407445fd9
+102,Matts Creek Shelter,797.2,825,37.599529,-79.413179,VA,matched,Matts Creek Shelter,785.1,12.1,835,3,1.0,0,Official A.T. Shelter,Natural Bridge Appalachian Trail Club,db3d6a00-13fc-406a-893a-bcc0e295c69d
+103,Johns Hollow Shelter,801.2,1010,37.612929,-79.391812,VA,matched,Johns Hollow Shelter,789.0,12.2,1020,3,1.0,63,Official A.T. Shelter,Natural Bridge Appalachian Trail Club,b1e10540-1368-47a0-8a75-db612ab1387d
+104,Punchbowl Shelter,810.0,2495,37.677801,-79.338505,VA,matched,Punchbowl Shelter,797.8,12.2,2500,10,1.0,261,Official A.T. Shelter,Natural Bridge Appalachian Trail Club,1e363651-3511-4c55-aace-76a100fd2350
+105,Brown Mtn Creek Shelter,819.7,1382,37.709377,-79.268247,VA,matched,Brown Mountain Creek Shelter,807.3,12.4,1395,9,1.0,19,Official A.T. Shelter,Natural Bridge Appalachian Trail Club,0155c6d6-2c61-487c-843f-2e4f204c4aa2
+106,Cow Camp Gap Shelter,825.4,3154,37.745005,-79.212687,VA,matched,Cow Camp Gap Shelter,812.9,12.5,3160,4,1.0,352,Official A.T. Shelter,Natural Bridge Appalachian Trail Club,c793c611-c4de-4a8e-a6ce-f49119127f11
+107,Seeley-Woodworth Shelter,835.4,3786,37.819005,-79.15491,VA,matched,Seeley-Woodworth Shelter,823.1,12.3,3770,5,1.0,69,Official A.T. Shelter,Natural Bridge Appalachian Trail Club,230bc2f1-21f1-41ea-8e0f-e8dc6b76d610
+108,The Priest Shelter,842.3,3836,37.817792,-79.070371,VA,matched,The Priest Shelter,829.7,12.6,3840,16,1.0,119,Official A.T. Shelter,Natural Bridge Appalachian Trail Club,e90877f7-1669-4ddf-adce-2a920ee0ba22
+109,Harpers Creek Shelter,850.0,1839,37.85622,-79.000532,VA,matched,Harpers Creek Shelter,837.3,12.7,1800,4,1.0,87,Official A.T. Shelter,Tidewater Appalachian Trail Club,f54783c5-da31-43b0-9354-4baba1d981ea
+110,Maupin Field Shelter,856.1,2703,37.88492,-78.993673,VA,matched,Maupin Field Shelter,843.5,12.6,2720,4,1.0,124,Official A.T. Shelter,Tidewater Appalachian Trail Club,54e032cf-255f-464d-a9aa-8f756e4908f9
+111,Paul C. Wolfe Shelter,872.0,1581,37.9853,-78.883689,VA,matched,Paul C. Wolfe Shelter,859.3,12.7,1700,15,1.0,10,Official A.T. Shelter,Old Dominion Appalachian Trail Club,c08cb4a8-1f41-411f-9567-5222dc607fe3
+112,Calf Mtn Shelter,884.5,2659,38.085526,-78.785836,VA,matched,Calf Mountain Shelter,872.0,12.5,2700,25,1.0,356,Official A.T. Shelter,Potomac Appalachian Trail Club,f7fc8ea2-c21f-441a-a12e-e1267fbdaaae
+113,Blackrock Hut Shelter,897.6,2599,38.214202,-78.743192,VA,matched,Blackrock Hut,885.0,12.6,2645,23,1.0,100,Official A.T. Shelter,Potomac Appalachian Trail Club,49ad05e8-891d-4be9-a745-15114c481911
+114,Pinefield Hut Shelter,910.7,2444,38.290528,-78.646033,VA,matched,Pinefield Hut,898.2,12.5,2430,24,1.0,105,Official A.T. Shelter,Potomac Appalachian Trail Club,452c2ccf-7a81-4ef7-80df-e8ae698105c2
+115,Hightop Hut Shelter,919.0,3170,38.333147,-78.55859,VA,matched,Hightop Hut,906.4,12.6,3175,20,1.0,151,Official A.T. Shelter,Potomac Appalachian Trail Club,0a06a64d-4b60-4977-8f19-05f3aca21c82
+116,Bearfence Mtn Hut Shelter,931.6,3102,38.444127,-78.47048,VA,matched,Bearfence Mountain Hut,918.8,12.8,3110,7,1.0,106,Official A.T. Shelter,Potomac Appalachian Trail Club,987f9d96-20ec-4cf9-9f21-1a677390a6b9
+117,Rock Spring Hut Shelter,943.1,3406,38.553498,-78.408583,VA,matched,Rock Spring Hut,930.3,12.8,3465,25,1.0,106,Official A.T. Shelter,Potomac Appalachian Trail Club,afe80535-b79e-46ce-bbb0-ac7f53d00de6
+118,Byrds Nest 3 Hut Shelter,954.1,3257,38.634408,-78.324043,VA,matched,Byrds Nest #3 Hut,941.2,12.9,3290,25,1.0,27,Official A.T. Shelter,Potomac Appalachian Trail Club,5d61b67a-709a-45a8-a8a0-ffaf8785b534
+119,Pass Mtn Hut Shelter,958.7,2706,38.676568,-78.319183,VA,matched,Pass Mountain Hut,945.6,13.1,2690,25,1.0,211,Official A.T. Shelter,Potomac Appalachian Trail Club,07751de3-7342-44e4-9e97-804abf3ffbe9
+120,Gravel Springs Hut Shelter,971.9,2486,38.763848,-78.233913,VA,matched,Gravel Springs Hut,958.7,13.2,2480,26,1.0,153,Official A.T. Shelter,Potomac Appalachian Trail Club,79587e4c-51c9-47d6-b2cf-134e03489323
+121,Tom Floyd Wayside Shelter,982.4,1928,38.850428,-78.163953,VA,matched,Tom Floyd Wayside Shelter,969.2,13.2,1900,26,1.0,58,Official A.T. Shelter,Potomac Appalachian Trail Club,7c9841b8-f667-4355-89f6-c58a2e446c9d
+122,Jim and Molly Denton Shelter,990.5,1289,38.890158,-78.083063,VA,matched,Jim & Molly Denton Shelter,977.3,13.2,1310,10,0.89,63,Official A.T. Shelter,Potomac Appalachian Trail Club,e85dab6f-3db8-4630-8af7-056751270362
+123,Manassas Gap Shelter,996.0,1652,38.930702,-78.032686,VA,matched,Manassas Gap Shelter,982.8,13.2,1655,1,1.0,69,Official A.T. Shelter,Potomac Appalachian Trail Club,bd32f6c6-7282-4f03-be31-25eed8cc06a0
+124,Whiskey Hollow Shelter,1000.4,1294,38.969248,-77.996143,VA,matched,Whiskey Hollow Shelter,987.3,13.1,1230,105,1.0,278,Official A.T. Shelter,Potomac Appalachian Trail Club,7a18ee9e-65f1-47d9-ad1b-d58e86fcc58a
+125,Rod Hollow Shelter,1008.8,912,39.047604,-77.944374,VA,matched,Rod Hollow Shelter,995.7,13.1,840,26,1.0,195,Official A.T. Shelter,Potomac Appalachian Trail Club,f42a11f5-4f3e-4a50-95ae-01680951bd94
+126,Sam Moore Shelter,1015.8,951,39.090638,-77.886573,VA,matched,Sam Moore Shelter,1002.6,13.2,990,26,1.0,109,Official A.T. Shelter,Potomac Appalachian Trail Club,15446252-8d7a-40b8-bf55-8e03fd4b7778
+127,David Lesser Memorial Shelter,1030.0,1386,39.227207,-77.7794,VA,matched,David Lesser Shelter,1016.8,13.2,1380,27,0.73,74,Official A.T. Shelter,Potomac Appalachian Trail Club,f686d612-5710-47e1-b8c3-d5b732678bb1
+128,Ed Garvey Shelter,1046.1,1090,39.359796,-77.661974,MD,matched,Ed Garvey Shelter,1032.4,13.7,1100,22,1.0,69,Official A.T. Shelter,Potomac Appalachian Trail Club,3993c216-7d8a-41fd-88d8-437a799f10ae
+129,Crampton Gap Shelter,1050.2,980,39.41258,-77.6373,MD,matched,Crampton Gap Shelter,1036.5,13.7,1000,24,1.0,288,Official A.T. Shelter,Potomac Appalachian Trail Club,473dc296-7d1e-4d20-b5bc-7cc9e5dcc380
+130,Rocky Run Shelter 1,1054.9,907,39.460932,-77.631185,MD,matched,Rocky Run Shelters,1041.5,13.4,970,27,0.9,238,Official A.T. Shelter,Potomac Appalachian Trail Club,133fef18-53e9-4e34-bd4f-1496979c8904
+,Rocky Run Shelter 2,1055.0,962,39.462151,-77.631071,MD,added,,,,,,,182,Official A.T. Shelter,Potomac Appalachian Trail Club,25d4632e-312e-48fc-b9a4-3a2540db826e
+132,Pine Knob Shelter,1062.5,1389,39.542434,-77.60218,MD,matched,Pine Knob Shelter,1049.0,13.5,1360,33,1.0,204,Official A.T. Shelter,Potomac Appalachian Trail Club,3031c309-b2fb-4de0-b910-f7f1a66e2f6a
+134,Ensign Cowall Shelter,1070.9,1360,39.630999,-77.555973,MD,matched,Ensign Cowall Shelter,1057.2,13.7,1430,27,1.0,35,Official A.T. Shelter,Potomac Appalachian Trail Club,0ca6f11f-b015-4238-8059-670d0b496733
+135,Raven Rock Shelter,1076.0,1655,39.673328,-77.529882,MD,matched,Raven Rock Shelter,1062.1,13.9,1654,34,1.0,122,Official A.T. Shelter,Potomac Appalachian Trail Club,cb08ebf0-8c3c-428c-9253-141f517ab07e
+136,Deer Lick Shelter 2,1085.4,1410,39.766218,-77.484962,PA,matched,Deer Lick Shelters,1071.7,13.7,1420,16,0.9,14,Official A.T. Shelter,Potomac Appalachian Trail Club,98e0f710-aa70-4256-a555-b631e492eb82
+,Deer Lick Shelter 1,1085.4,1409,39.766048,-77.484972,PA,added,,,,,,,23,Official A.T. Shelter,Potomac Appalachian Trail Club,aa4b3980-4d58-40c4-8781-6c785937c04b
+,Tumbling Run Shelter 1,1088.8,1093,39.804995,-77.478122,PA,added,,,,,,,32,Official A.T. Shelter,Potomac Appalachian Trail Club,0bc4d198-44f9-41f2-a4f3-93aa475d9b98
+138,Tumbling Run Shelter 2,1088.8,1093,39.804959,-77.477992,PA,matched,Tumbling Run Shelters,1075.3,13.5,1120,14,0.92,21,Official A.T. Shelter,Potomac Appalachian Trail Club,1bd46b63-10cd-48ab-b4ff-eca65ed7106d
+139,Rocky Mtn Shelter 1,1095.2,1560,39.86851,-77.500913,PA,matched,Rocky Mountain Shelters,1081.9,13.3,1520,27,0.83,93,Official A.T. Shelter,Potomac Appalachian Trail Club,6b25e818-5a63-4e0d-882e-e377cc1c47cb
+,Rocky Mtn Shelter 2,1095.2,1565,39.866858,-77.500913,PA,added,,,,,,,150,Official A.T. Shelter,Potomac Appalachian Trail Club,4f21a713-176e-4d02-933d-e400479f64da
+140,Quarry Gap Shelter,1100.7,1468,39.932208,-77.486353,PA,matched,Quarry Gap Shelters,1087.5,13.2,1455,25,1.0,23,Official A.T. Shelter,Potomac Appalachian Trail Club,a9a47f75-563b-43c1-b9c7-c36632553d07
+141,Birch Run Shelter,1108.0,1812,39.985107,-77.419762,PA,matched,Birch Run Shelter,1094.9,13.1,1795,28,1.0,29,Official A.T. Shelter,Potomac Appalachian Trail Club,82ba8757-6b9e-4916-a79e-bd972dcbbab1
+142,Toms Run Shelter,1114.0,1296,40.033841,-77.356752,PA,matched,Toms Run Shelters,1101.1,12.9,1300,19,1.0,13,Official A.T. Shelter,Potomac Appalachian Trail Club,da17447a-0f5b-469a-975e-55fd878a6026
+143,James Fry at Tagg Run Shelter,1125.1,764,40.063001,-77.206234,PA,matched,James Fry Shelter,1112.0,13.1,805,12,0.6,364,Official A.T. Shelter,Mountain Club of Maryland,6adf2c5a-6ec4-4ac6-bd26-d199e795f100
+144,Alec Kennedy Shelter,1133.3,944,40.11177,-77.10437,PA,matched,Alec Kennedy Shelter,1120.1,13.2,850,29,1.0,151,Official A.T. Shelter,Mountain Club of Maryland,8e31bb71-3a86-405d-b507-c11b9762cbee
+145,Darlington Shelter,1151.6,1248,40.301988,-77.087232,PA,matched,Darlington Shelter,1138.3,13.3,1250,28,1.0,140,Official A.T. Shelter,Mountain Club of Maryland,54023d43-724e-4ed8-b26e-2cc498ef321e
+146,Cove Mtn (PA) Shelter,1159.0,1130,40.363578,-77.067597,PA,matched,Cove Mountain Shelter,1145.6,13.4,1200,29,0.73,171,Official A.T. Shelter,Mountain Club of Maryland,86ad6d94-171f-47ae-af08-3c21eebb63ae
+147,Clarks Ferry Shelter,1167.2,1179,40.392237,-76.994083,PA,matched,Clarks Ferry Shelter,1153.9,13.3,1260,16,1.0,45,Official A.T. Shelter,York Hiking Club,8552cf63-2e9f-4243-bddc-d354ae90d0a0
+148,Peters Mtn Shelter,1174.2,1165,40.425841,-76.879446,PA,matched,Peters Mountain Shelter,1160.6,13.6,970,15,1.0,47,Official A.T. Shelter,Susquehanna Appalachian Trail Club,9ca77bac-32da-4e21-87bf-fe450fd5cf38
+149,Rausch Gap Shelter,1192.7,1084,40.498648,-76.600472,PA,matched,Rausch Gap Shelter,1178.6,14.1,980,30,1.0,138,Official A.T. Shelter,Susquehanna Appalachian Trail Club,15fdb720-8858-4708-95d7-4190d42a05be
+150,William Penn Shelter,1206.2,1349,40.495593,-76.414447,PA,matched,William Penn Shelter,1192.0,14.2,1300,30,1.0,95,Official A.T. Shelter,Blue Mountain Eagle Climbing Club,cecc085a-1874-4985-a795-4256ab88e400
+151,501 Shelter,1210.2,1463,40.513174,-76.346837,PA,matched,501 Shelter,1196.1,14.1,1460,37,1.0,190,Official A.T. Shelter,Blue Mountain Eagle Climbing Club,75de15f3-5e98-458b-adb4-09b4c127a997
+152,Eagles Nest Shelter,1225.4,1542,40.54936,-76.152757,PA,matched,Eagles Nest Shelter,1211.2,14.2,1510,31,1.0,406,Official A.T. Shelter,Blue Mountain Eagle Climbing Club,b8c1dad8-0cb4-4f3f-95c2-4d6d6ecd8420
+153,Windsor Furnace Shelter,1240.5,873,40.590548,-75.941602,PA,matched,Windsor Furnace Shelter,1225.9,14.6,940,31,1.0,158,Official A.T. Shelter,Blue Mountain Eagle Climbing Club,accfc9c9-543d-407b-9621-0d95469c81a8
+154,Eckville Shelter,1249.6,630,40.633748,-75.958262,PA,matched,Eckville Shelter,1235.0,14.6,600,31,1.0,200,Official A.T. Shelter,Blue Mountain Eagle Climbing Club,f383b890-5249-4aad-bb04-fa8bf6c3aad8
+155,Allentown Shelter,1257.2,1476,40.683068,-75.873612,PA,matched,Allentown Shelter,1242.4,14.8,1350,20,1.0,35,Official A.T. Shelter,Allentown Hiking Club,4fd04709-23ef-4fac-ab5d-31f1afbf6900
+156,Bake Oven Knob Shelter,1267.2,1377,40.75412,-75.727431,PA,matched,Bake Oven Knob Shelter,1252.4,14.8,1380,35,1.0,14,Official A.T. Shelter,Blue Mountain Eagle Climbing Club,4dc51ace-cf68-41bf-acab-bb95ebddfc3f
+157,George W. Outerbridge Shelter,1274.7,943,40.782228,-75.617782,PA,matched,George W. Outerbridge Shelter,1259.2,15.5,1000,32,1.0,32,Official A.T. Shelter,Keystone Trails Association,9447654b-31b7-4d55-83d6-d16a126532d3
+158,Leroy A. Smith Shelter,1292.0,1433,40.839398,-75.359782,PA,matched,Leroy A. Smith Shelter,1275.9,16.1,1410,33,1.0,103,Official A.T. Shelter,Appalachian Mountain Club - Delaware Valley Chapter,cb852206-d218-4847-bb2c-242098ff3d10
+159,Kirkridge Shelter,1305.7,1497,40.936728,-75.186802,PA,matched,Kirkridge Shelter,1289.6,16.1,1480,34,1.0,39,Official A.T. Shelter,Appalachian Mountain Club - Delaware Valley Chapter,42392dfc-bdac-49ac-8abe-e7358904c30a
+161,Brink Rd Shelter,1336.4,1117,41.153148,-74.838362,NJ,matched,Brink Road Shelter,1320.9,15.5,1110,50,0.89,229,Official A.T. Shelter,New York-New Jersey Trail Conference,3ad8db05-c8d3-451d-8fbc-8399a78135c0
+162,Gren Anderson Shelter,1342.9,1295,41.199491,-74.753052,NJ,matched,Gren Anderson Shelter,1327.6,15.3,1320,34,1.0,167,Official A.T. Shelter,New York-New Jersey Trail Conference,40a85d40-f8ee-4fd6-943e-36e9179399c4
+163,Mashipacong Shelter,1348.5,1412,41.252167,-74.68636,NJ,matched,Mashipacong Shelter,1333.4,15.1,1425,35,1.0,6,Official A.T. Shelter,New York-New Jersey Trail Conference,88cd98b1-76e5-4846-b116-9ee1fbdbe658
+164,Rutherford Shelter,1351.6,1343,41.277153,-74.678101,NJ,matched,Rutherford Shelter,1336.0,15.6,1345,42,1.0,304,Official A.T. Shelter,New York-New Jersey Trail Conference,c171d7bc-e6be-4345-88d2-3c3f0e2c2e0f
+165,High Point Shelter,1355.4,1282,41.315766,-74.657675,NJ,matched,High Point Shelter,1340.6,14.8,1280,35,1.0,126,Official A.T. Shelter,New York-New Jersey Trail Conference,a74a6589-463d-4c57-8bcb-2840a82643e4
+166,Pochuck Mtn Shelter,1367.8,880,41.271268,-74.515347,NJ,matched,Pochuck Mountain Shelter,1353.0,14.8,840,36,1.0,55,Official A.T. Shelter,New York-New Jersey Trail Conference,5ab5ec10-05cc-439a-9e42-f9c03182d2a9
+167,Wawayanda Shelter,1379.2,1204,41.202224,-74.398139,NJ,matched,Wawayanda Shelter,1364.5,14.7,1200,36,1.0,64,Official A.T. Shelter,New York-New Jersey Trail Conference,931a63af-b1d9-4517-b28c-8286316a0b82
+168,Wildcat Shelter,1391.0,1085,41.268273,-74.2682,NY,matched,Wildcat Shelter,1376.7,14.3,1180,36,1.0,121,Official A.T. Shelter,New York-New Jersey Trail Conference,f995776c-df8d-449b-ae34-9282b58b61f5
+169,Fingerboard Shelter,1404.7,1306,41.263315,-74.104042,NY,matched,Fingerboard Shelter,1391.2,13.5,1300,7,1.0,68,Official A.T. Shelter,New York-New Jersey Trail Conference,8cbafcd3-26c4-453c-b4be-7add6513e4ff
+170,William Brien Memorial Shelter,1409.9,1078,41.279608,-74.059358,NY,matched,William Brien Memorial Shelter,1396.5,13.4,1070,15,1.0,11,Official A.T. Shelter,New York-New Jersey Trail Conference,381a536b-e7f6-4b87-a4c7-ce7252c57eb3
+171,West Mtn Shelter,1415.0,1218,41.282448,-74.009194,NY,matched,West Mountain Shelter,1399.9,15.1,1240,10,1.0,1616,Official A.T. Shelter,New York-New Jersey Trail Conference,4f052901-95f3-4402-a9f1-9b4bc4cc3d64
+172,RPH Shelter,1444.9,358,41.514511,-73.79281,NY,matched,RPH Shelter,1431.8,13.1,360,38,1.0,34,Official A.T. Shelter,New York-New Jersey Trail Conference,7172bf74-c822-4fb4-b245-bf5437f079ff
+173,Morgan Stewart Shelter,1453.5,1322,41.564547,-73.692168,NY,matched,Morgan Stewart Memorial Shelter,1440.8,12.7,1285,39,0.76,8,Official A.T. Shelter,New York-New Jersey Trail Conference,d4f65cf2-fdcc-436d-b418-f64e33eac14e
+174,Telephone Pioneers Shelter,1461.2,941,41.60385,-73.61927,NY,matched,Telephone Pioneers Shelter,1448.6,12.6,910,39,1.0,130,Official A.T. Shelter,New York-New Jersey Trail Conference,6d21ee3f-e4e7-410f-8158-5f66451d2f25
+175,Wiley Shelter,1469.9,742,41.637889,-73.532795,NY,matched,Wiley Shelter,1457.4,12.5,740,35,1.0,23,Official A.T. Shelter,New York-New Jersey Trail Conference,0e05d658-f667-4134-9cd5-0b8b62607fd5
+176,Ten Mile River Shelter,1474.0,307,41.66518,-73.509636,CT,matched,Ten Mile River Shelter,1461.4,12.6,290,35,1.0,87,Official A.T. Shelter,Appalachian Mountain Club - Connecticut Chapter,19681759-d361-48c9-ac29-8d1908f60527
+177,Mt. Algo Shelter,1482.6,648,41.731788,-73.496359,CT,matched,Mt. Algo Shelter,1469.8,12.8,655,46,1.0,80,Official A.T. Shelter,Appalachian Mountain Club - Connecticut Chapter,2567d752-65b2-472f-983a-d41e6f6af288
+178,Stewart Hollow Brook Shelter,1490.1,420,41.779307,-73.418498,CT,matched,Stewart Hollow Brook Shelter,1477.1,13.0,425,3,1.0,60,Official A.T. Shelter,Appalachian Mountain Club - Connecticut Chapter,acc617f5-94f4-4079-9c44-f60369246a46
+179,Pine Swamp Brook Shelter,1500.0,1078,41.881657,-73.391626,CT,matched,Pine Swamp Brook Shelter,1487.1,12.9,1075,2,1.0,92,Official A.T. Shelter,Appalachian Mountain Club - Connecticut Chapter,f05457fc-3ac2-4327-84bd-5ff7691edd6c
+180,Limestone Spring Shelter,1512.1,994,41.975402,-73.392382,CT,matched,Limestone Spring Shelter,1498.4,13.7,980,8,1.0,257,Official A.T. Shelter,Appalachian Mountain Club - Connecticut Chapter,fad31e22-ebca-4e0d-96cc-454bcfdfe339
+181,Riga Shelter,1519.0,1659,42.015649,-73.451956,CT,matched,Riga Shelter,1505.8,13.2,1610,3,1.0,106,Official A.T. Shelter,Appalachian Mountain Club - Connecticut Chapter,e74e70ce-8755-492f-a242-773784015763
+182,Brassie Brook Shelter,1520.2,1738,42.028415,-73.453304,CT,matched,Brassie Brook Shelter,1507.0,13.2,1705,8,1.0,58,Official A.T. Shelter,Appalachian Mountain Club - Connecticut Chapter,3fd1e380-4f85-4c0c-a56e-c5ba3317ed8b
+184,Glen Brook Shelter,1528.3,1832,42.11108,-73.427677,MA,matched,Glen Brook Shelter,1515.9,12.4,1885,36,1.0,187,Official A.T. Shelter,Appalachian Mountain Club - Western Massachusetts Chapter,6dad6167-0990-4da9-a6ba-9c3c66676da0
+183,The Hemlocks Shelter,1528.3,1942,42.109724,-73.429122,MA,matched,The Hemlocks Shelter,1515.8,12.5,1880,39,1.0,89,Official A.T. Shelter,Appalachian Mountain Club - Western Massachusetts Chapter,e5a4ed8c-39bb-408e-a07c-f828ff0b05fb
+185,Tom Leonard Shelter,1542.6,1548,42.164827,-73.305784,MA,matched,Tom Leonard Shelter,1530.2,12.4,1540,4,1.0,34,Official A.T. Shelter,Appalachian Mountain Club - Western Massachusetts Chapter,9232e127-aa4a-43b2-a3dd-6096da48ff54
+186,Mt. Wilcox South Shelter 1,1547.5,1818,42.207729,-73.268266,MA,matched,Mt. Wilcox South Shelter,1535.6,11.9,1720,3,0.92,69,Official A.T. Shelter,Appalachian Mountain Club - Western Massachusetts Chapter,97185dcf-2f91-4d8e-80d6-30454480d914
+,Mt. Wilcox South Shelter 2,1547.7,1784,42.207206,-73.267302,MA,added,,,,,,,106,Official A.T. Shelter,Appalachian Mountain Club - Western Massachusetts Chapter,2824bcef-c60c-4a4b-8f13-8966390c67d7
+187,Mt. Wilcox North Shelter,1549.4,1952,42.221078,-73.25021,MA,matched,Mt. Wilcox North Shelter,1537.3,12.1,2100,2,1.0,291,Official A.T. Shelter,Appalachian Mountain Club - Western Massachusetts Chapter,19e81491-38af-453a-a573-79fb5df04509
+188,Upper Goose Pond Cabin Shelter,1561.8,1530,42.288736,-73.181356,MA,matched,Upper Goose Pond Cabin,1551.5,10.3,1483,80,1.0,657,Official A.T. Shelter,Appalachian Mountain Club - Western Massachusetts Chapter,2be66c9a-7b1a-4461-b3aa-25c66166097e
+189,October Mtn Shelter,1572.7,1913,42.355015,-73.154159,MA,matched,October Mountain Shelter,1560.3,12.4,1950,14,1.0,19,Official A.T. Shelter,Appalachian Mountain Club - Western Massachusetts Chapter,83a7d8c8-54a1-4f51-80b0-36cf83d5776b
+190,Kay Wood Shelter,1581.5,1783,42.452096,-73.161474,MA,matched,Kay Wood Shelter,1569.1,12.4,1860,2,1.0,243,Official A.T. Shelter,Appalachian Mountain Club - Western Massachusetts Chapter,f649f006-922d-4283-84ce-22ead934d8e6
+191,Mark Noepel Shelter,1597.8,2673,42.608655,-73.184103,MA,matched,Mark Noepel Shelter,1585.8,12.0,2750,5,1.0,167,Official A.T. Shelter,Appalachian Mountain Club - Western Massachusetts Chapter,4326dba1-f3a9-4f14-a8ee-e8cca7eaa179
+192,Wilbur Clearing Shelter,1604.2,2203,42.667809,-73.170122,MA,matched,Wilbur Clearing Shelter,1592.4,11.8,2300,6,1.0,254,Official A.T. Shelter,Appalachian Mountain Club - Western Massachusetts Chapter,04b800ae-3df2-41b1-8dc1-c928770ba897
+193,Seth Warner Shelter,1614.0,2204,42.772019,-73.136909,VT,matched,Seth Warner Shelter,1602.3,11.7,2180,10,1.0,182,Official A.T. Shelter,Green Mountain Club,67bb2509-def4-41c3-a8e6-0868c9018947
+194,Congdon Shelter,1621.1,2088,42.848122,-73.109989,VT,matched,Congdon Shelter,1609.5,11.6,2060,7,1.0,10,Official A.T. Shelter,Green Mountain Club,1e7b95fa-315c-439a-b9bb-d7cd3f54fca5
+195,Melville Nauheim Shelter,1626.9,2458,42.88787,-73.095568,VT,matched,Melville Nauheim Shelter,1615.4,11.5,2330,41,1.0,80,Official A.T. Shelter,Green Mountain Club,95426f0f-0850-4325-a503-4120e2686b12
+196,Goddard Shelter,1635.3,3565,42.974122,-73.072117,VT,matched,Goddard Shelter,1623.9,11.4,3540,35,1.0,0,Official A.T. Shelter,Green Mountain Club,e6b01ef8-9bcf-4baa-afc2-7eab3026a1a9
+197,Kid Gore Shelter,1639.5,2786,43.01413,-73.042935,VT,matched,Kid Gore Shelter,1628.2,11.3,2795,8,1.0,45,Official A.T. Shelter,Green Mountain Club,96a94e44-5dec-47c0-bee3-56996364d82a
+198,Story Spring Shelter,1644.3,2803,43.050457,-73.012435,VT,matched,Story Spring Shelter,1632.8,11.5,2810,12,1.0,8,Official A.T. Shelter,Green Mountain Club,5c716464-a8b6-4f98-9f59-604bce6710fb
+,GMC Caretaker Hut Shelter,1651.7,3936,43.085908,-72.924844,VT,added,,,,,,,3,Official A.T. Shelter,Green Mountain Club,75d5ebbb-f165-4655-a044-2958e5b6ba6c
+199,Stratton Pond Shelter,1654.8,2659,43.100536,-72.964049,VT,matched,Stratton Pond Shelter,1643.2,11.6,2565,41,1.0,163,Official A.T. Shelter,Green Mountain Club,da888a93-f743-4fe7-9d84-a7dcb7d8b367
+200,William B. Douglas Shelter,1659.2,2207,43.144559,-72.990915,VT,matched,William B Douglas Shelter,1648.1,11.1,2210,18,1.0,333,Official A.T. Shelter,Green Mountain Club,99d2c4fd-f886-4b9f-84ca-c4695162ee93
+201,Spruce Peak Shelter,1662.6,2155,43.178603,-72.995206,VT,matched,Spruce Peak Shelter,1651.1,11.5,2180,3,1.0,87,Official A.T. Shelter,Green Mountain Club,fae93dea-b89c-48b4-baac-f8354ad037dc
+202,Bromley Shelter,1667.4,2559,43.222417,-72.950505,VT,matched,Bromley Shelter,1655.9,11.5,2560,5,1.0,79,Official A.T. Shelter,Green Mountain Club,c68f20f9-57f2-4f5f-bedd-a0607063f8f4
+203,Peru Peak Shelter,1675.5,2597,43.301274,-72.952346,VT,matched,Peru Peak Shelter,1664.0,11.5,2605,41,1.0,0,Official A.T. Shelter,Green Mountain Club,62e67a6b-4d94-42e8-b958-6fea220f98ec
+204,Lost Pond Shelter,1680.2,2181,43.347597,-72.953069,VT,matched,Lost Pond Shelter,1668.7,11.5,2150,40,1.0,45,Official A.T. Shelter,Green Mountain Club,0e8dc47a-e039-4f2f-9898-13930f043b61
+205,Old Job Shelter,1681.6,1673,43.354157,-72.928486,VT,matched,Old Job Shelter,1670.2,11.4,1525,13,1.0,1395,Official A.T. Shelter,Green Mountain Club,bd2be34d-c40b-4d25-8cee-409764a3eae3
+206,Big Branch Shelter,1681.9,1493,43.36425,-72.946399,VT,matched,Big Branch Shelter,1670.4,11.5,1460,13,1.0,6,Official A.T. Shelter,Green Mountain Club,d5460156-2b23-4687-b2ef-40a27afe20e5
+207,Little Rock Pond Shelter,1685.3,1873,43.398763,-72.954786,VT,matched,Little Rock Pond Shelter,1673.7,11.6,1920,606,1.0,32,Official A.T. Shelter,Green Mountain Club,580f203c-937b-49aa-a708-2081143bf6c3
+208,Greenwall Shelter,1690.2,2024,43.440597,-72.929491,VT,matched,Greenwall Shelter,1678.5,11.7,2025,2,1.0,370,Official A.T. Shelter,Green Mountain Club,f96febb6-289c-4e7b-ac90-c2f0377fd18c
+209,Minerva Hinchey Shelter,1695.3,1601,43.48787,-72.924549,VT,matched,Minerva Hinchey Shelter,1683.6,11.7,1605,2,1.0,50,Official A.T. Shelter,Green Mountain Club,b9b2de39-e374-43d2-96d4-328ceef0a6b2
+210,Clarendon Shelter,1699.2,1219,43.523679,-72.912648,VT,matched,Clarendon Shelter,1687.3,11.9,1190,17,1.0,66,Official A.T. Shelter,Green Mountain Club,d399ed28-d7cb-480b-bcb9-d3fe5206a0d6
+211,Governor Clement Shelter,1705.6,1909,43.564664,-72.848317,VT,matched,Governor Clement Shelter,1693.4,12.2,1900,4,1.0,3,Official A.T. Shelter,Green Mountain Club,f04b136d-880e-4b74-8c1b-d5e228497d84
+212,Cooper Lodge Shelter,1709.9,3897,43.60601,-72.822496,VT,matched,Cooper Lodge Shelter,1697.7,12.2,3900,6,1.0,2,Official A.T. Shelter,Green Mountain Club,4c481b69-1220-4513-a3c1-a5e0d878e979
+213,Pico Camp Shelter,1712.8,3488,43.639105,-72.830479,VT,matched,Pico Camp Shelter,1700.2,12.6,3510,48,1.0,417,Official A.T. Shelter,Green Mountain Club,125b1754-1b7c-404a-b84d-f47cf0ef74fb
+214,Churchill Scott Shelter,1714.3,2581,43.644971,-72.853341,VT,matched,Churchill Scott Shelter,1702.1,12.2,2560,10,1.0,98,Official A.T. Shelter,Green Mountain Club,9f22ee0c-72c8-4871-8c23-53abab8e567e
+217,Stony Brook Shelter,1726.5,1767,43.691821,-72.73017,VT,matched,Stony Brook Shelter,1714.0,12.5,1760,7,1.0,56,Official A.T. Shelter,Green Mountain Club,700ab9a4-8b43-4319-9670-25718e43c137
+218,Winturri Shelter,1735.9,1932,43.662268,-72.622037,VT,matched,Wintturi Shelter,1723.9,12.0,1910,13,0.88,222,Official A.T. Shelter,Green Mountain Club,ada1ea6c-2044-4484-9a02-e5dcd3f4c971
+220,Thistle Hill Shelter,1748.9,1707,43.69525,-72.475356,VT,matched,Thistle Hill Shelter,1736.2,12.7,1680,8,1.0,167,Official A.T. Shelter,Green Mountain Club,32ae7b55-18d0-4e90-9f1f-94fb2ab597fc
+221,Happy Hill Shelter,1758.5,1355,43.723991,-72.365221,VT,matched,Happy Hill Shelter,1745.0,13.5,1460,2,1.0,124,Official A.T. Shelter,Green Mountain Club,c57b7a84-ef59-4e5a-9408-a38d31676013
+222,Velvet Rocks Shelter,1766.3,1003,43.702536,-72.264711,NH,matched,Velvet Rocks Shelter,1752.3,14.0,1040,3,1.0,138,Official A.T. Shelter,Dartmouth Outing Club,1d5ad983-0a96-4518-8181-a0948380f827
+223,Moose Mtn Shelter,1775.4,2094,43.727206,-72.149259,NH,matched,Moose Mountain Shelter,1761.8,13.6,1850,3,1.0,53,Official A.T. Shelter,Dartmouth Outing Club,318c758b-7e92-44f4-9939-ed745191f763
+224,Trapper John Shelter,1781.7,1344,43.783134,-72.111492,NH,matched,Trapper John Shelter,1767.5,14.2,1345,4,1.0,262,Official A.T. Shelter,Dartmouth Outing Club,9f164897-2a0c-47e6-931f-5013ef5be851
+225,Smarts Mtn Fire Warden's Cabin Shelter,1788.3,3223,43.825333,-72.037399,NH,matched,Smarts Mountain Cabin,1774.1,14.2,3220,3,0.46,29,Official A.T. Shelter,Dartmouth Outing Club,002923ba-8e50-4fb3-84dd-e9031d94756b
+226,Hexacuba Shelter,1793.5,2236,43.876215,-72.026836,NH,matched,Hexacuba Shelter,1779.5,14.0,1980,3,1.0,172,Official A.T. Shelter,Dartmouth Outing Club,db40093c-73a9-422d-8290-8d43a79f0424
+227,Jeffers Brook Shelter,1809.7,1319,43.996623,-71.888944,NH,matched,Jeffers Brook Shelter,1795.2,14.5,1350,6,1.0,60,Official A.T. Shelter,Dartmouth Outing Club,701dc97c-a2df-4442-a859-e857c701a085
+228,Beaver Brook Shelter,1816.3,3701,44.033071,-71.811297,NH,matched,Beaver Brook Shelter,1802.1,14.2,3650,4,1.0,61,Official A.T. Shelter,Dartmouth Outing Club,081c31e3-689f-4e59-bbb2-721201f70bcf
+229,Eliza Brook Shelter,1825.0,2398,44.10082,-71.742372,NH,matched,Eliza Brook Campsite Shelter,1811.1,13.9,2400,45,1.0,34,Official A.T. Shelter,Appalachian Mountain Club,d5cd4e1d-783b-474e-b1c7-aaf1043fc44f
+230,Kinsman Pond Shelter,1828.8,3732,44.136907,-71.732381,NH,matched,Kinsman Pond Campsite Shelter,1815.1,13.7,3750,13,1.0,129,Official A.T. Shelter,Appalachian Mountain Club,d7de48d8-1c1d-464b-95c8-dc3c316dca1b
+231,Lonesome Lake Hut,1830.7,2765,44.138531,-71.703179,NH,matched,Lonesome Lake Hut,1817.0,13.7,2760,13,1.0,27,Additional Shelter,Appalachian Mountain Club,ef806b3e-bb35-4c04-865a-d76439bdb0af
+232,Greenleaf Hut,1840.0,4189,44.16026,-71.660225,NH,matched,Greenleaf Hut,1826.3,13.7,4200,3,1.0,1255,Additional Shelter,Appalachian Mountain Club,572b4250-3bd9-41b1-87e7-6ce8f6397cac
+233,Garfield Ridge Shelter,1843.4,4008,44.190732,-71.608356,NH,matched,Garfield Ridge Campsite & Shelter,1830.2,13.2,3900,5,1.0,95,Official A.T. Shelter,Appalachian Mountain Club,62d175a5-0ea4-40ac-beb9-857633df965e
+234,Galehead Hut,1845.8,3777,44.187974,-71.56888,NH,matched,Galehead Hut,1832.9,12.9,3800,23,1.0,39,Additional Shelter,Appalachian Mountain Club,5d85bf99-e7b0-43e5-bd0d-efd0fa1154df
+235,Guyot Shelter,1848.6,4139,44.161043,-71.535013,NH,matched,Guyot Campsite Shelter,1835.7,12.9,4580,2,1.0,798,Official A.T. Shelter,Appalachian Mountain Club,b266143c-08db-428d-940b-0f24cd2ddf40
+236,Zealand Falls Hut,1852.5,2634,44.195937,-71.494375,NH,matched,Zealand Falls Hut,1839.9,12.6,2630,13,1.0,11,Additional Shelter,Appalachian Mountain Club,4ccd30a2-1b8c-409b-8a2c-81139ae9807f
+237,Ethan Pond Shelter,1857.4,2869,44.177184,-71.426797,NH,matched,Ethan Pond Campsite Shelter,1844.7,12.7,2860,17,1.0,174,Official A.T. Shelter,Appalachian Mountain Club,833a2666-3b53-4213-9863-dc05b9934664
+238,Mizpah Spring Hut,1867.1,3794,44.219413,-71.369631,NH,matched,Mizpah Spring Hut,1854.0,13.1,3800,14,1.0,6,Additional Shelter,Appalachian Mountain Club,b1474194-481d-434c-91d5-d626bbe2f512
+239,Lake of the Clouds Hut,1871.8,5009,44.258916,-71.31898,NH,matched,Lake of the Clouds Hut,1858.7,13.1,5012,15,1.0,19,Additional Shelter,Appalachian Mountain Club,875a9d87-4767-4b6e-a0d0-21482fb6ec20
+240,The Perch Shelter,1877.2,4304,44.324062,-71.311922,NH,matched,The RMS Perch Shelter,1864.3,12.9,4313,123,0.82,975,Official A.T. Shelter,Randolph Mountain Club,1aa4821d-60ad-441a-8ee0-1c4c5483c49e
+241,Madison Spring Hut,1878.7,4795,44.327914,-71.283316,NH,matched,Madison Spring Hut,1865.8,12.9,4825,18,1.0,3,Additional Shelter,Appalachian Mountain Club,b5eecae2-c817-4ff1-bd8f-39de13af3ed6
+243,Carter Notch Hut,1891.5,3288,44.259339,-71.195407,NH,matched,Carter Notch Hut,1879.5,12.0,3350,11,1.0,111,Additional Shelter,Appalachian Mountain Club,fa056c2c-d0c3-4f2b-b3bc-021d90328695
+244,Imp Shelter,1898.6,3190,44.329001,-71.15018,NH,matched,Imp Campsite Shelter,1886.7,11.9,3250,19,1.0,122,Official A.T. Shelter,Appalachian Mountain Club,f4c83f72-db4b-42bc-9285-27feb092715e
+245,Rattle River Shelter,1904.4,1266,44.380015,-71.107544,NH,matched,Rattle River Shelter,1892.8,11.6,1260,16,1.0,0,Official A.T. Shelter,Appalachian Mountain Club,a24e5f8f-0288-47d0-8671-2a60b44fb6d7
+246,Gentian Pond Shelter,1917.7,2166,44.451808,-71.069403,NH,matched,Gentian Pond Shelter & Campsite,1906.5,11.2,2166,2,1.0,175,Official A.T. Shelter,Appalachian Mountain Club,16e2d288-a9f0-4e81-b44e-e196db13e5a1
+247,Carlo Col Shelter,1922.6,2970,44.488685,-71.016176,ME,matched,Carlo Col Shelter & Campsite,1911.7,10.9,2945,2,1.0,299,Official A.T. Shelter,Appalachian Mountain Club,c6af4274-b211-4992-8beb-b68a3d93848f
+248,Full Goose Shelter,1927.1,3010,44.525178,-70.980883,ME,matched,Full Goose Shelter,1916.1,11.0,3030,3,1.0,3,Official A.T. Shelter,Appalachian Mountain Club,359244c8-7caa-4aeb-9b38-7679b3dbccbd
+249,Speck Pond Shelter,1931.6,3428,44.564721,-70.973613,ME,matched,Speck Pond Shelter & Campsite,1921.2,10.4,3500,3,1.0,63,Official A.T. Shelter,Appalachian Mountain Club,dafa8429-57fe-45db-9ddb-286e404f52a8
+250,Baldpate Lean-to Shelter,1938.7,2732,44.598465,-70.911642,ME,matched,Baldpate Lean-to,1928.1,10.6,2645,5,1.0,146,Official A.T. Shelter,Maine Appalachian Trail Club,37b30d25-33ef-4561-80e5-5a1a8df468f9
+251,Frye Notch Lean-to Shelter,1942.3,2310,44.627974,-70.900426,ME,matched,Frye Notch Lean-to,1931.6,10.7,2280,48,1.0,0,Official A.T. Shelter,Maine Appalachian Trail Club,8799d389-4b68-40ea-9a4f-951f3023003f
+252,Hall Mtn Lean-to Shelter,1952.9,2631,44.700909,-70.82476,ME,matched,Hall Mountain Lean-to,1942.1,10.8,2635,13,1.0,3,Official A.T. Shelter,Maine Appalachian Trail Club,86da6c19-0efd-4536-9ee5-bb90f7b37579
+253,Bemis Mtn Lean-to Shelter,1965.6,2785,44.810191,-70.755861,ME,matched,Bemis Mountain Lean-to,1954.9,10.7,2790,2,1.0,87,Official A.T. Shelter,Maine Appalachian Trail Club,453dc8b2-e7e0-4b59-926d-c4cd0907bf0b
+254,Sabbath Day Pond Lean-to Shelter,1973.8,2411,44.840937,-70.66214,ME,matched,Sabbath Day Pond Lean-to,1963.2,10.6,2390,2,1.0,64,Official A.T. Shelter,Maine Appalachian Trail Club,7a902bcf-ef5a-41df-a131-1b6b6d9be13b
+255,Piazza Rock Lean-to Shelter,1984.8,2090,44.90419,-70.530008,ME,matched,Piazza Rock Lean-to,1974.4,10.4,2080,3,1.0,43,Official A.T. Shelter,Maine Appalachian Trail Club,ddfdcbdb-28ad-4d61-a8b2-525c04095676
+256,Poplar Ridge Lean-to Shelter,1993.2,2944,44.970074,-70.44593,ME,matched,Poplar Ridge Lean-to,1983.3,9.9,2920,47,1.0,2,Official A.T. Shelter,Maine Appalachian Trail Club,8ef2113a-5a05-4ce3-a0af-df38164e0dd5
+257,Spaulding Mtn Lean-to Shelter,2001.1,3141,44.995771,-70.341342,ME,matched,Spaulding Mountain Lean-to,1991.3,9.8,3140,0,1.0,42,Official A.T. Shelter,Maine Appalachian Trail Club,49045514-e0b5-4839-811a-3b56e75781bf
+258,Horns Pond Lean-to Shelter 2,2019.7,3158,45.143859,-70.329671,ME,matched,Horns Pond Lean-tos,2009.9,9.8,3160,2,0.91,56,Official A.T. Shelter,Maine Appalachian Trail Club,8abc00a1-1944-43a2-aafb-7b2ded8ca361
+,Horns Pond Day Use Shelter,2019.7,3156,45.144261,-70.330209,ME,added,,,,,,,3,Official A.T. Shelter,Maine Appalachian Trail Club,19d55f69-fc3a-448d-9930-23e664862f65
+,Horns Pond Lean-to Shelter 1,2019.7,3154,45.143763,-70.329628,ME,added,,,,,,,66,Official A.T. Shelter,Maine Appalachian Trail Club,5601a04f-bf90-4032-a72a-7f1ffbdd24bd
+259,Little Bigelow Lean-to Shelter,2030.1,1793,45.139213,-70.191165,ME,matched,Little Bigelow Lean-to,2020.1,10.0,1760,5,1.0,64,Official A.T. Shelter,Maine Appalachian Trail Club,3e32dbcd-f5ab-4d4d-aa71-66c12cd6d175
+260,West Carry Pond Lean-to Shelter,2038.0,1345,45.158061,-70.099757,ME,matched,West Carry Pond Lean-to,2027.8,10.2,1340,4,1.0,48,Official A.T. Shelter,Maine Appalachian Trail Club,80d2e29b-b21c-4be7-9728-e68395927121
+261,Pierce Pond Lean-to Shelter,2048.1,1144,45.240289,-70.055432,ME,matched,Pierce Pond Lean-to,2037.8,10.3,1150,6,1.0,51,Official A.T. Shelter,Maine Appalachian Trail Club,e837c4ef-c5b4-4319-8190-b5d80e150442
+262,Pleasant Pond Lean-to Shelter,2057.6,1323,45.271219,-69.91674,ME,matched,Pleasant Pond Lean-to,2047.5,10.1,1320,3,1.0,105,Official A.T. Shelter,Maine Appalachian Trail Club,61b8d239-fdf9-4777-8878-2815235ddad6
+263,Bald Mtn Brook Lean-to Shelter,2066.5,1310,45.258451,-69.799616,ME,matched,Bald Mountain Brook Lean-to,2056.5,10.0,1280,15,1.0,66,Official A.T. Shelter,Maine Appalachian Trail Club,55cd3715-dfde-4896-bce0-7a408303b3f7
+264,Moxie Bald Lean-to Shelter,2070.6,1220,45.270685,-69.74532,ME,matched,Moxie Bald Lean-to,2060.6,10.0,1220,2,1.0,39,Official A.T. Shelter,Maine Appalachian Trail Club,7a950187-e8c2-40d2-9846-2fb38f1646db
+265,Horseshoe Canyon Lean-to Shelter,2079.7,852,45.282687,-69.627674,ME,matched,Horseshoe Canyon Lean-to,2069.5,10.2,880,9,1.0,50,Official A.T. Shelter,Maine Appalachian Trail Club,869eab13-76ad-4718-acff-e112fc39eed8
+266,Leeman Brook Lean-to Shelter,2091.9,1069,45.351537,-69.49871,ME,matched,Leeman Brook Lean-to,2081.5,10.4,1060,6,1.0,8,Official A.T. Shelter,Maine Appalachian Trail Club,8658e220-c201-460b-b422-d7f97717be5a
+267,Wilson Valley Lean-to Shelter,2099.5,981,45.398834,-69.459144,ME,matched,Wilson Valley Lean-to,2088.9,10.6,1000,13,1.0,31,Official A.T. Shelter,Maine Appalachian Trail Club,a8f03287-0f83-46eb-bf55-b79fe1d89753
+268,Long Pond Stream Lean-to Shelter,2104.2,911,45.421158,-69.410237,ME,matched,Long Pond Stream Lean-to,2093.6,10.6,930,50,1.0,53,Official A.T. Shelter,Maine Appalachian Trail Club,88dd051d-8249-4d59-a241-b27a9ebda7ef
+269,Cloud Pond Lean-to Shelter,2108.1,2419,45.418105,-69.353827,ME,matched,Cloud Pond Lean-to,2097.6,10.5,2420,48,1.0,278,Official A.T. Shelter,Maine Appalachian Trail Club,e939eba4-9789-4c02-9fc4-a73fd49be304
+270,Chairback Gap Lean-to Shelter,2114.8,1982,45.453181,-69.262415,ME,matched,Chairback Gap Lean-to,2104.5,10.3,2000,53,1.0,2,Official A.T. Shelter,Maine Appalachian Trail Club,c9861673-e35b-466d-b3c3-6c00e7a95d32
+271,Carl A. Newhall Lean-to Shelter,2124.2,1927,45.531091,-69.315116,ME,matched,Carl A. Newhall Lean-to,2114.4,9.8,1860,4,1.0,34,Official A.T. Shelter,Maine Appalachian Trail Club,0574d15d-03e6-4cef-ab87-1d7b5f1efbf9
+272,Logan Brook Lean-to Shelter,2130.7,2396,45.56105,-69.23477,ME,matched,Logan Brook Lean-to,2121.6,9.1,2480,32,1.0,10,Official A.T. Shelter,Maine Appalachian Trail Club,fdb701b9-df2b-419f-9da6-6fffbcd1d7d8
+273,East Branch (Pleasant River) Lean-to Shelter,2134.2,1247,45.596782,-69.198185,ME,matched,East Branch Lean-to,2125.2,9.0,1225,3,0.59,21,Official A.T. Shelter,Maine Appalachian Trail Club,fd5bb582-5311-4a87-9ff9-9d60f0523cdc
+274,Cooper Brook Falls Lean-to Shelter,2142.0,904,45.640471,-69.087346,ME,matched,Cooper Brook Falls Lean-to,2133.3,8.7,880,5,1.0,26,Official A.T. Shelter,Maine Appalachian Trail Club,f349f50f-c2d8-42d5-96f8-b0393500b90c
+275,Potaywadjo Spring Lean-to Shelter,2152.9,616,45.706546,-69.007389,ME,matched,Potaywadjo Spring Lean-to,2144.7,8.2,710,2,1.0,35,Official A.T. Shelter,Maine Appalachian Trail Club,b0c98b1e-36bc-4840-9bcb-72a421d76445
+281,Nahmakanta Stream Lean-to Shelter,2157.3,536,45.735381,-69.059142,ME,matched,Nahmakanta Stream Lean-to,2149.0,8.3,512,963,1.0,5,Official A.T. Shelter,Maine Appalachian Trail Club,c13321b4-7d6f-4c1d-877e-d7658b8131c1
+276,Wadleigh Stream Lean-to Shelter,2162.7,675,45.746992,-69.144499,ME,matched,Wadleigh Stream Lean-to,2154.8,7.9,685,4,1.0,16,Official A.T. Shelter,Maine Appalachian Trail Club,efb337b1-0961-4e2a-bb58-6313238446c9
+277,Rainbow Stream Lean-to Shelter,2170.3,1001,45.799076,-69.170533,ME,matched,Rainbow Stream Lean-to,2162.9,7.4,1020,10,1.0,5,Official A.T. Shelter,Maine Appalachian Trail Club,febd72ce-f123-47d2-a5cb-3b9566f92d5c
+278,Hurd Brook Lean-to Shelter,2180.9,716,45.818502,-69.01848,ME,matched,Hurd Brook Lean-to,2174.4,6.5,715,2,1.0,2,Official A.T. Shelter,Maine Appalachian Trail Club,2316a81c-8003-4960-8603-7b61257dc680
+279,The Birches Lean-to Shelter 1,2193.9,1072,45.886765,-68.999043,ME,matched,The Birches Shelters,2187.8,6.1,1080,2,0.92,47,Official A.T. Shelter,Maine Appalachian Trail Club,31d5ea35-ffb6-469f-803e-9494f6497c75
+,The Birches Lean-to Shelter 2,2193.9,1072,45.886845,-68.998982,ME,added,,,,,,,48,Official A.T. Shelter,Maine Appalachian Trail Club,8646c21f-2634-4133-b714-6b7ee3351027
+61,,,,,,TN,removed,Watauga Lake Shelter,430.5,,2130,,,,,,
+75,,,,,,VA,removed,Davis Path Campsite,548.5,,2840,,,,,,
+131,,,,,,MD,removed,Dahlgren Backpack Campground,1043.3,,980,,,,,,
+133,,,,,,MD,removed,Pogo Memorial Campsite,1052.2,,1500,,,,,,
+137,,,,,,PA,removed,Antietam Shelter,1074.1,,890,,,,,,
+160,,,,,,NJ,removed,Backpacker Camp #2,1301.3,,1287,,,,,,
+215,,,,,,VT,removed,Tucker Johnson Camping Area,1705.0,,2250,,,,,,
+216,,,,,,VT,removed,Gifford Woods State Park,1707.3,,1660,,,,,,
+219,,,,,,VT,removed,Cloudland Market Shelter,1733.9,,1480,,,,,,
+280,,,,,,NH,removed,Hermit Lake Shelters,1860.1,,3875,,,,,,
+242,,,,,,NH,removed,Osgood Tent Site,1868.4,,2554,,,,,,

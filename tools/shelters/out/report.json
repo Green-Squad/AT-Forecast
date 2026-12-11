@@ -1,0 +1,30 @@
+{
+  "atc_shelters": 280,
+  "current_shelters": 281,
+  "matched": 270,
+  "added": 10,
+  "removed": 11,
+  "centerline_features": 3027,
+  "centerline_statuses": {
+    "Official A.T. Route": 3027
+  },
+  "centerline_raw_miles": 2161.96,
+  "scale_to_official": 1.01695,
+  "official_miles": 2198.6,
+  "chain_gaps_mi": [],
+  "unchained_parts": 1,
+  "far_from_trail_over_400m": [
+    "Amicalola Falls (Max Epperson) Shelter",
+    "Black Gap Shelter",
+    "Whitley Gap Shelter",
+    "Pickle Branch Shelter",
+    "Eagles Nest Shelter",
+    "West Mtn Shelter",
+    "Upper Goose Pond Cabin Shelter",
+    "Old Job Shelter",
+    "Pico Camp Shelter",
+    "Greenleaf Hut",
+    "Guyot Shelter",
+    "The Perch Shelter"
+  ]
+}

@@ -25,6 +25,7 @@ import sys
 import time
 import urllib.parse
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 
 import numpy as np
 
@@ -235,14 +236,27 @@ def main():
     # elevation
     if not args.no_elevation:
         elev_cache = cached(args.cache, "elevation.json", lambda: {})
+        todo = sorted({f"{s['lat']},{s['lon']}" for s in shelters} - set(elev_cache))
+
+        def fetch(key):
+            lat, lon = key.split(",")
+            try:
+                return key, get_json(EPQS, {"x": lon, "y": lat, "units": "Feet", "wkid": 4326}).get("value")
+            except Exception as e:  # leave blank for review rather than abort
+                print("elevation failed", key, e, file=sys.stderr)
+                return key, None
+
+        # EPQS takes several seconds per point, so query in parallel.
+        with ThreadPoolExecutor(max_workers=8) as pool:
+            for key, v in pool.map(fetch, todo):
+                if v is not None:
+                    elev_cache[key] = v
         for s in shelters:
-            key = f"{s['lat']},{s['lon']}"
-            if key not in elev_cache:
-                r = get_json(EPQS, {"x": s["lon"], "y": s["lat"], "units": "Feet", "wkid": 4326})
-                elev_cache[key] = r.get("value")
-                time.sleep(0.1)
-            v = elev_cache[key]
-            s["elevation"] = round(float(v)) if v not in (None, "", -1000000) else None
+            v = elev_cache.get(f"{s['lat']},{s['lon']}")
+            try:
+                s["elevation"] = round(float(v)) if float(v) > -1000 else None
+            except (TypeError, ValueError):
+                s["elevation"] = None
         if args.cache:
             with open(os.path.join(args.cache, "elevation.json"), "w") as f:
                 json.dump(elev_cache, f)
